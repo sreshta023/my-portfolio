@@ -62,3 +62,5 @@ dev-portfolio/
 ```
 
 The current portfolio content is a starting point based on previously shared project and skill details. Review every detail before publishing. In particular, replace placeholder contact links and confirm education dates, grades, and project descriptions.
+
+current working portfolio: https://myportfolio-olive-one-69.vercel.app/
